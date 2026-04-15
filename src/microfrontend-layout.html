@@ -1,0 +1,16 @@
+<single-spa-router>
+  <!--
+
+    This is the single-spa Layout Definition for your microfrontends.
+    See https://single-spa.js.org/docs/layout-definition/ for more information.
+
+  -->
+
+  <redirect from="/" to="/dashboard"></redirect>
+
+  <main>
+    <route path="dashboard">
+      <application name="@bci/dashboard-widget"></application>
+    </route>
+  </main>
+</single-spa-router>
